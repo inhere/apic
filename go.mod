@@ -3,7 +3,7 @@ module github.com/inhere/apic
 go 1.26.0
 
 require (
-	github.com/getkin/kin-openapi v0.153.0
+	github.com/getkin/kin-openapi v0.154.0
 	github.com/goccy/go-yaml v1.19.2
 	github.com/gookit/color v1.6.3
 	github.com/gookit/gcli/v3 v3.8.7
